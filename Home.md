@@ -14,11 +14,11 @@ Arduino es un dispositivo programable de hardware basada en un microcontrolador 
 #### 2. PULSADOR
 Un pulsador o botón es un periférico que se conecta en la entrada de la placa base. Su principal función es que permite el paso de la intensidad cuando es pulsado. Una vez que se deja de presionar, vuelve a su posición inicial. 
 
-![IMGpulsador](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/leds.jpg)
+![IMGpulsador](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/pulsador.jpg)
 
 #### 3. LEDS
 Un LED es un diodo que emite luz al ser atravesado por la corriente eléctrica
 
-![IMGled](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/pulsador.jpg)
+![IMGled](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/leds.jpg)
 
 
