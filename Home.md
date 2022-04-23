@@ -26,3 +26,18 @@ Un LED es un diodo que emite luz al ser atravesado por la corriente eléctrica. 
 La patilla mas larga es la positiva, mientras que la mas corta, la negativa.
 
 Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de disitinto color para su perfecta diferenciación.
+
+
+## Montaje Arduino
+Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, que al haber sido accionado, encenderá una de las Leds. Esto supone el turno del primer jugador. 
+
+![IMGmontaje1LED](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/Montaje1Led.jpeg)
+
+Como vemos, el pulsador se alimenta de la corriente cuando se activa y encenderá el LED cuando el botón se haya apretado. Posteriormente, cuando se vuelva a dar al botón, se apagará. Es muy importante el uso de resistencias para el pulsador y el LED puesto que si no se utilizasen, el LED acabaría fundiéndose. 
+
+Cuando el jugador apague su botón, el otro jugador accionará el suyo y dará comienzo el turno del jugador 2. 
+El código de este segundo pulsador sigue en proceso. 
+
+![IMG2LEDs](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/IMG2Leds.png)
+
+Como podemos observar, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.  
