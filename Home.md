@@ -40,47 +40,81 @@ Cuando el jugador apague su botón, el otro jugador accionará el suyo y dará c
 ![IMG2LEDs](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/montaje2Leds2Pulsadores_nueva_version.jpeg)
 
 El código que necesitaremos será el siguiente: 
-`int PULSADOR1 = 3;
+
+int PULSADOR1 = 3;
+
 int PULSADOR2 = 5;
+
 int LED1 = 2;
+
 int LED2 = 4;
+
 int estado1 = LOW;
+
 int estado2 = LOW;
 
 void setup()
+
 {
+
   pinMode(PULSADOR1, INPUT);
+
   pinMode(PULSADOR2, INPUT);
+
   pinMode(LED1, OUTPUT);
+
   pinMode(LED2, OUTPUT);
 
+
   digitalWrite (LED1, LOW);
+
   digitalWrite (LED2, LOW);
+
 
 }
 
 void loop()
+
 {
+
   do {
+
   estado1 = digitalRead(PULSADOR1); 
-  estado2 = digitalRead(PULSADOR2); 
+
+  estado2 = digitalRead(PULSADOR2);
+ 
 
   }while(estado1 == LOW && estado2 == LOW);
   
-  if ( estado1 == HIGH ){
-    digitalWrite(LED1, !digitalRead(LED1));      
+
+  if ( estado1 == HIGH )
+  {
+
+    digitalWrite(LED1, !digitalRead(LED1));  
+    
   }
          
-  if ( estado2 == HIGH ){
-    digitalWrite(LED2, !digitalRead(LED2));      
+
+  if ( estado2 == HIGH )
+  {
+
+    digitalWrite(LED2, !digitalRead(LED2)); 
+     
   }    
-  //comprobar pulsaciones largas      
-   do {
+
+  //comprobar pulsaciones largas   
+   
+   do 
+  {
+
   estado1 = digitalRead(PULSADOR1); 
+
   estado2 = digitalRead(PULSADOR2); 
 
+
   }while(estado1 == HIGH || estado2 == HIGH);       
-         
-}`
+        
+}
+
 
 Como podemos observar, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.  
