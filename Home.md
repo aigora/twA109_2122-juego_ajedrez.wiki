@@ -28,7 +28,7 @@ La patilla mas larga es la positiva, mientras que la mas corta, la negativa.
 Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de disitinto color para su perfecta diferenciación.
 
 
-## Montaje Arduino
+## MONTAJE ARDUINO
 Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, que al haber sido accionado, encenderá una de las Leds. Esto supone el turno del primer jugador. 
 
 ![IMGmontaje1LED](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/Montaje1Led.jpeg)
