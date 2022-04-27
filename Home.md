@@ -25,96 +25,63 @@ Un LED es un diodo que emite luz al ser atravesado por la corriente eléctrica. 
 
 La patilla mas larga es la positiva, mientras que la mas corta, la negativa.
 
-Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de disitinto color para su perfecta diferenciación.
+Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de distinto color para su perfecta diferenciación.
 
 
 ## MONTAJE ARDUINO
-Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, que al haber sido accionado, encenderá una de las Leds. Esto supone el turno del primer jugador. 
+Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, 2 Leds y cables. Además, utilizaremos 3 resistencias de 300 Ohmnios, una para cada Led y otra para el pulsador. Es muy importante el uso de resistencias para el pulsador y el LED puesto que si no se utilizasen, el LED acabaría fundiéndose.Por otra parte, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.
 
-![IMGmontaje1LED](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/Montaje1Led.jpeg)
+![IMGmontaje_1puls_2Leds](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/1puls_2leds_v1.png)
 
-Como vemos, el pulsador se alimenta de la corriente cuando se activa y encenderá el LED cuando el botón se haya apretado. Posteriormente, cuando se vuelva a dar al botón, se apagará. Es muy importante el uso de resistencias para el pulsador y el LED puesto que si no se utilizasen, el LED acabaría fundiéndose. 
-
-Cuando el jugador apague su botón, el otro jugador accionará el suyo y dará comienzo el turno del jugador 2.  
-
-![IMG2LEDs](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/montaje2Leds2Pulsadores_nueva_version.jpeg)
+Al accionar el pulsador, encenderá las 2 Leds a la vez, y comprobará que el juego ha empezado. Posteriormente, cuando el programa lea que es el turno del primer jugador (Jugador 1), desconectará el Led2 y mantendrá conectado el Led1. Cuando el programa lea que es el turno del jugador 2, desconectará el Led1 y mantendrá conectado el Led1. 
+Cuando el jugador vuelva a accionar el botón, se apagará la Led encendida. Esto puede suponer el fin del juego.   
 
 El código que necesitaremos será el siguiente: 
 
-int PULSADOR1 = 3;
 
-int PULSADOR2 = 5;
+int PULSADOR = 3;
 
-int LED1 = 2;
+int LED1=2;
 
-int LED2 = 4;
+int LED2=4;
 
-int estado1 = LOW;
+int estado1=LOW;
 
-int estado2 = LOW;
+int estado2=LOW;
 
-void setup()
 
-{
+void setup()  {
 
-  pinMode(PULSADOR1, INPUT);
-
-  pinMode(PULSADOR2, INPUT);
+  pinMode(PULSADOR,INPUT);
 
   pinMode(LED1, OUTPUT);
 
-  pinMode(LED2, OUTPUT);
+  pinMode(LED2,OUTPUT);
 
+  digitalWrite(LED1, LOW);
 
-  digitalWrite (LED1, LOW);
-
-  digitalWrite (LED2, LOW);
-
+  digitalWrite(LED2, LOW);
 
 }
 
-void loop()
 
-{
+void loop()  {
 
-  do {
-
-  estado1 = digitalRead(PULSADOR1); 
-
-  estado2 = digitalRead(PULSADOR2);
  
+  while(digitalRead(PULSADOR)==LOW);
 
-  }while(estado1 == LOW && estado2 == LOW);
-  
+  estado1 = digitalRead(LED1);
 
-  if ( estado1 == HIGH )
-  {
+  digitalWrite(LED1, !estado1);
 
-    digitalWrite(LED1, !digitalRead(LED1));  
-    
-  }
-         
+  estado2 = digitalRead(LED2);
 
-  if ( estado2 == HIGH )
-  {
+  digitalWrite(LED2, !estado2);
 
-    digitalWrite(LED2, !digitalRead(LED2)); 
-     
-  }    
+  while(digitalRead(PULSADOR)==HIGH);
 
-  //comprobar pulsaciones largas   
-   
-   do 
-  {
-
-  estado1 = digitalRead(PULSADOR1); 
-
-  estado2 = digitalRead(PULSADOR2); 
-
-
-  }while(estado1 == HIGH || estado2 == HIGH);       
-        
 }
 
 
-Como podemos observar, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.  
+
+  
