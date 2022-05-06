@@ -1,6 +1,6 @@
 # INFORME DEL TRABAJO
 ## INTRODUCCIÓN
-Este proyecto realizado por la asignatura de Informática ha estado formado por 3 participantes: Luis Rubio, David Torrero y Andrés Romero. La cuestión principal del trabajo ha sido realizar un programa para que 2 usuarios puedan jugar al ajedrez por turnos implementando unas Leds para identificar al jugador que le toca mover su pieza. 
+Este proyecto realizado durante la asignatura de Informática en el 1º año de Ingeniería Electrónica ha estado formado por 3 participantes: Luis Rubio, David Torrero y Andrés Romero. La cuestión principal del trabajo ha sido realizar un programa para que 2 usuarios puedan jugar al ajedrez por turnos implementando unas Leds para identificar al jugador que le toca mover su pieza. 
 ## PARTES
 Para ello, hemos repartido los trabajos de manera equitativa. Primero nos pusimos de acuerdo en la idea del proyecto. Y posteriormente cada uno se centró en una parte: 
 - Luis Rubio se centró en el código del programa de ajedrez, la conexión cableada, la comunicación PC con el Arduino, La persistencia en donde está trabajando con los ficheros del programa y conjuntamente con Andrés en la parte de gestión de memoria. 
