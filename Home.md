@@ -1,4 +1,5 @@
 # JUEGO DE AJEDREZ
+Para el informe del trabajo, pinche [aquí](https://github.com/aigora/twA109_2122-juego_ajedrez/wiki/INFORME).
 ## Identificación de sensores, actuadores e indicadores
 Es importante conocer que elementos utilizaremos para cumplir los objetivos del trabajo y sus funcionalidades. Para nuestro trabajo, utilizaremos:
 
