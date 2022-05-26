@@ -30,14 +30,13 @@ Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de distinto color pa
 
 
 ## MONTAJE ARDUINO
-Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, 2 Leds y cables. Además, utilizaremos 3 resistencias de 300 Ohmnios, una para cada Led y otra para el pulsador. Es muy importante el uso de resistencias para el pulsador y el LED puesto que si no se utilizasen, el LED acabaría fundiéndose.Por otra parte, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.
+Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, 3 Leds y cables. Además, utilizaremos 4 resistencias de 300 Ohmios, una para cada Led y otra para el pulsador. Es muy importante el uso de resistencias para el pulsador y el LED puesto que, si no se utilizasen, el LED acabaría fundiéndose. Por otra parte, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.
 
 ![IMGmontaje_1puls_2Leds](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/1puls_2leds_v1.png)
 
-Al accionar el pulsador, encenderá las 2 Leds a la vez, y comprobará que el juego ha empezado. Posteriormente, cuando el programa lea que es el turno del primer jugador (Jugador 1), desconectará el Led2 y mantendrá conectado el Led1. Cuando el programa lea que es el turno del jugador 2, desconectará el Led1 y mantendrá conectado el Led1. 
-Cuando el jugador vuelva a accionar el botón, se apagará la Led encendida. Esto puede suponer el fin del juego.   
+Al estar conectado con el programa en Visual, deberá recibir una señal para comprobar el turno del jugador. En este caso, el jugador debe pulsar el botón al finalizar su turno. Cuando comienza el programa, se pulsará el botón y se encenderá la luz del jugador 1, indicando que es su turno. Cuando finalice su movimiento, el jugador 1 presionará de nuevo el botón, se apagará el led del jugador 1 y se iluminará el led del jugador 2, y cuando acabe su jugada volverá a presionar el botón, se apagará el led 2 y se encenderá el led 1, y así hasta que se acaba el juego, en donde se iluminará el 3º led.    
 
-El código que necesitaremos será el siguiente: 
+El código que necesitaremos será el siguiente (Esta NO es la versión final)
 
 
 int PULSADOR = 3;
