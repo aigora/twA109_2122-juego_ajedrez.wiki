@@ -4,8 +4,9 @@ Para el informe del trabajo, pinche [aquí](https://github.com/aigora/twA109_212
 Es importante conocer que elementos utilizaremos para cumplir los objetivos del trabajo y sus funcionalidades. Para nuestro trabajo, utilizaremos:
 
 * Placa Base de Arduino
-* Pulsador
+* 2 Pulsadores
 * 3 Leds
+* Pantalla LCD
 
 #### 1. ARDUINO
 Arduino es un dispositivo programable de hardware basada en un microcontrolador que sirve para grabar instrucciones. En este trabajo conectaremos nuestro periférico principal que será un pulsador.
@@ -28,60 +29,16 @@ La patilla mas larga es la positiva, mientras que la mas corta, la negativa.
 
 Hay distintos tipos de LEDs en Arduino, pero utilizaremos 3 de distinto color para su perfecta diferenciación.
 
+#### 4. PANTALLA LCD
+Una pantalla de cristal líquido o LCD es una pantalla delgada y plana formada por un número de píxeles en color colocados delante de una fuente de luz o reflectora. Este dispositivo contiene 16 columnas con 2 filas y un controlador I2C que visualiza nuestros datos de medición. El funcionamiento de esta pantalla está relacionado en la impresión de los datos en el LCD que tenemos a la mano; los datos que se muestran pueden ser mostrados de manera simple como con la manera de usar un cursor para imprimir los datos en cualquier parte de nuestra pantalla LCD. 
+
+![IMG_LCD](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/th.jpg)
+
+
 
 ## MONTAJE ARDUINO
-Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un pulsador, 3 Leds y cables. Además, utilizaremos 4 resistencias de 300 Ohmios, una para cada Led y otra para el pulsador. Es muy importante el uso de resistencias para el pulsador y el LED puesto que, si no se utilizasen, el LED acabaría fundiéndose. Por otra parte, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código.
+Tras haber realizado las conexiones del ordenador al Arduino, procedemos a realizar el montaje en nuestra placa. Esta consistirá en un 2 pulsadores, 3 Leds, nuestra pantalla LCD y cables. Además, utilizaremos 3 resistencias de 300 Ohmios, una para cada Led. Es muy importante el uso de resistencias para el pulsador y el LED puesto que, si no se utilizasen, el LED acabaría fundiéndose. Por otra parte, cada indicador o actuador va conectado a uno de los pins digitales del Arduino, para que se pueda declarar en el código. Como podemos observar, los Leds están conectados en los pines digitales 3, 5 y 6 y los pulsadores en 8 y 9. 
 
-![IMGmontaje_1puls_2Leds](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/1puls_2leds_v1.png)
+![IMG_circuitoLCD](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/IMG_circuitoLCD1.png)
 
-Al estar conectado con el programa en Visual, deberá recibir una señal para comprobar el turno del jugador. En este caso, el jugador debe pulsar el botón al finalizar su turno. Cuando comienza el programa, se pulsará el botón y se encenderá la luz del jugador 1, indicando que es su turno. Cuando finalice su movimiento, el jugador 1 presionará de nuevo el botón, se apagará el led del jugador 1 y se iluminará el led del jugador 2, y cuando acabe su jugada volverá a presionar el botón, se apagará el led 2 y se encenderá el led 1, y así hasta que se acaba el juego, en donde se iluminará el 3º led.    
-
-El código que necesitaremos será el siguiente (Esta NO es la versión final)
-
-
-int PULSADOR = 3;
-
-int LED1=2;
-
-int LED2=4;
-
-int estado1=LOW;
-
-int estado2=LOW;
-
-
-void setup()  {
-
-  pinMode(PULSADOR,INPUT);
-
-  pinMode(LED1, OUTPUT);
-
-  pinMode(LED2,OUTPUT);
-
-  digitalWrite(LED1, LOW);
-
-  digitalWrite(LED2, LOW);
-
-}
-
-
-void loop()  {
-
- 
-  while(digitalRead(PULSADOR)==LOW);
-
-  estado1 = digitalRead(LED1);
-
-  digitalWrite(LED1, !estado1);
-
-  estado2 = digitalRead(LED2);
-
-  digitalWrite(LED2, !estado2);
-
-  while(digitalRead(PULSADOR)==HIGH);
-
-}
-
-
-
-  
+FALTA TEXTO POR ESCRIBIR ACERCA DEL MONTAJE Y FUNCIONAMIENTO 
