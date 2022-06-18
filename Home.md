@@ -41,4 +41,4 @@ Tras haber realizado las conexiones del ordenador al Arduino, procedemos a reali
 
 ![IMG_circuitoLCD](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/IMG_circuitoLCD1.png)
 
-FALTA TEXTO POR ESCRIBIR ACERCA DEL MONTAJE Y FUNCIONAMIENTO 
+# FALTA TEXTO POR ESCRIBIR ACERCA DEL MONTAJE Y FUNCIONAMIENTO 
