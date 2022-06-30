@@ -41,4 +41,15 @@ Tras haber realizado las conexiones del ordenador al Arduino, procedemos a reali
 
 ![IMG_circuitoLCD](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/IMG_circuitoLCD1.png)
 
-# FALTA TEXTO POR ESCRIBIR ACERCA DEL MONTAJE Y FUNCIONAMIENTO 
+El siguiente circuito funciona de la siguiente manera: Cuando comienza el programa, se enciende la pantalla LCD que saldrá con el mensaje "Jugador 1: T:00" en la primera fila de la pantalla y "Jugador 2: T:00" en la segunda. T será el tiempo que han decidido los jugadores para jugar que se pedirá por el programa de Visual. Cuando el jugador 1 (o blancas) quiera empezar a mover la primera pieza, se pulsará el botón del otro jugador y el tiempo de la pantalla empezará a correr hacia abajo. Cuando acabe su turno, el jugador accionará su botón, se detendrá su tiempo y entonces comenzará a bajar el tiempo del jugador 2, y así de manera reiterada. Cuando se le acabe el tiempo a alguno de los jugadores, se encenderá el Led rojo, que empezará a parpadear y en la pantalla saldrá como ganador el jugador aún con tiempo. 
+
+![LCD_ganador](https://github.com/aigora/twA109_2122-juego_ajedrez/blob/master/Imagenes/2022-06-30%20(2).png)
+
+#### COMUNICACIÓN SERIE ARDUINO-PC
+
+Desde Visual, se pedirá al usuario que indique el tiempo máximo de la duración de la partida, que se enviará al Arduino y realizará los cálculos necesarios para reajustar el cronómetro. 
+
+Por otra parte, la información de los tiempos que tarda cada jugador en realizar su movimiento hasta que acabe será enviada a Visual, que recogerá esos datos para luego enviarlos a un fichero que se podrá observar el tiempo que se ha transcurrido para realizar cada uno de los movimientos hechos. 
+
+
+Para el informe del trabajo, pinche [aquí](https://github.com/aigora/twA109_2122-juego_ajedrez/wiki/INFORME).
